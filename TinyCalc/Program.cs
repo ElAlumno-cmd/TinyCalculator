@@ -2,10 +2,13 @@
 
 int a=5, b=10;
 
-Console.Write("Erster Summand: ");
+Console.Write("Erster Operand: ");
 a = int.Parse(Console.ReadLine());
 
-Console.Write("Zweiter Summand: ");
+Console.Write("Zweiter Operand: ");
 b = int.Parse(Console.ReadLine());
 
-Console.WriteLine($"{a} + {b} = {a+b}");
+Console.WriteLine($"{a} + {b} = {a + b}");
+Console.WriteLine($"{a} - {b} = {a - b}");
+Console.WriteLine($"{a} * {b} = {a * b}");
+Console.WriteLine($"{a} / {b} = {a / b}");

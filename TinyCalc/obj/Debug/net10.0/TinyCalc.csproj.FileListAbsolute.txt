@@ -1,0 +1,14 @@
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\bin\Debug\net10.0\TinyCalc.exe
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\bin\Debug\net10.0\TinyCalc.deps.json
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\bin\Debug\net10.0\TinyCalc.runtimeconfig.json
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\bin\Debug\net10.0\TinyCalc.dll
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\bin\Debug\net10.0\TinyCalc.pdb
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\TinyCalc.GeneratedMSBuildEditorConfig.editorconfig
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\TinyCalc.AssemblyInfoInputs.cache
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\TinyCalc.AssemblyInfo.cs
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\TinyCalc.csproj.CoreCompileInputs.cache
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\TinyCalc.dll
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\refint\TinyCalc.dll
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\TinyCalc.pdb
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\TinyCalc.genruntimeconfig.cache
+Z:\4AHWII\SWP\Programs\TinyCalc\TinyCalc\obj\Debug\net10.0\ref\TinyCalc.dll
