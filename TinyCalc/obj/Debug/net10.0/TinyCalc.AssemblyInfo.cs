@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TinyCalc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4de4e929a8640aa0e1640b6cb94b05607621625c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aeb5bd43c108836309dfd7f1dd4b1ceb7ec7dbfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("TinyCalc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TinyCalc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
