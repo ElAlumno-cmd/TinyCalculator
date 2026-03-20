@@ -12,7 +12,7 @@ Console.WriteLine($"{a} + {b} = {a + b}");
 Console.WriteLine($"{a} - {b} = {a - b}");
 Console.WriteLine($"{a} * {b} = {a * b}");
 if ( b == 0 ) Console.WriteLine($"{a}/{b} ist undefiniert");
-else Console.WriteLine($"{a} / {b} = {a / b}");
+else Console.WriteLine($"{a} / {b} = {(double)a / b}");
 
 static int ReadOperand(string title)
 {
