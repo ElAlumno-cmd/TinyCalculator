@@ -1,4 +1,4 @@
-﻿Console.WriteLine("== Tiny Calculator ==");
+﻿Console.WriteLine("== Tiny Calculator by saro und eggj ==");
 
 int a, b;
 
